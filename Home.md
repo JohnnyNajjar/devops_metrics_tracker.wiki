@@ -8,7 +8,7 @@
 ## 🔍 Overview
 
 This project is a minimal but production-style environment to demonstrate modern DevOps workflows in practice.  
-Instead of abstract theory, it focuses on *experience*—with real tools, pipelines, containers, and jobs.
+Instead of abstract theory, it focuses on *experience* with real tools, pipelines, containers, and jobs.
 
 ---
 
